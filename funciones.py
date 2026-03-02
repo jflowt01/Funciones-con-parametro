@@ -1,26 +1,26 @@
 
 #Funciones con un parametro
-def mostrar_lenguaje(lenguaje):
+def mostrar_lenguaje(lenguaje: str):
     print(f"Estudiando a fondo: {lenguaje}")
 
 mostrar_lenguaje("Python")
 
-def estimar_calorias(minutos):
+def estimar_calorias(minutos : int | float):
     calorias = minutos * 8.5
     print(f"En {minutos} minutos quemaste aproximadamente {calorias} kcal.")
 
 estimar_calorias(45)
 
-def dolares_a_pesos(dolares):
+def convertir_dolares_pesos(dolares : int | float):
     pesos = dolares * 17.50
     print(f"${dolares} USD equivalen a ${pesos} MXN.")
 
-dolares_a_pesos(100)
+convertir_dolares_pesos(100)
 
 
 #Funciones con dos parametros
 # Calcula el Índice de Masa Corporal (IMC)
-def calcular_imc(peso_kg, altura_m):
+def calcular_imc(peso_kg: float, altura_m: float):
     imc = peso_kg / (altura_m ** 2)
     print(f"Tu IMC es: {imc:.2f}")
 
@@ -28,14 +28,14 @@ calcular_imc(75, 1.78)
 
 
 #Simula la conexión a una base de datos
-def conectar_bd(usuario, puerto):
+def conectar_bd(usuario: str, puerto: int):
     print(f"Usuario '{usuario}' conectado a la base de datos por el puerto {puerto}.")
 
 conectar_bd("_jair", 27017)
 
 
 # Calcula el rendimiento de una inversión simple
-def calcular_rendimiento(inversion_inicial, porcentaje_ganancia):
+def calcular_rendimiento(inversion_inicial: float, porcentaje_ganancia: float):
     total = inversion_inicial + (inversion_inicial * (porcentaje_ganancia / 100))
     print(f"Tu inversión creció a: ${total}")
 
@@ -43,7 +43,7 @@ calcular_rendimiento(5000, 10)
 
 # Funciones con parametro y una variable 
 # Muestra la rutina del día
-def mostrar_rutina(grupo_muscular):
+def mostrar_rutina(grupo_muscular: str):
     print(f"La rutina de hoy se enfoca en: {grupo_muscular}")
 
 # Definimos la variable
@@ -52,7 +52,7 @@ mostrar_rutina(dia_hoy)
 
 
 # Ejecuta un comando simulado de terminal
-def ejecutar_comando(comando):
+def ejecutar_comando(comando: str):
     print(f"Ejecutando en terminal: root@kali:~# {comando}")
 
 # Definimos la variable
@@ -61,7 +61,7 @@ ejecutar_comando(comando_nmap)
 
 
 # Función 3: Verifica el estado de una API
-def verificar_api(endpoint):
+def verificar_api(endpoint: str):
     print(f"Haciendo petición GET a la ruta: {endpoint} ... [200 OK]")
 
 # Definimos la variable 
@@ -72,13 +72,13 @@ verificar_api(ruta_reservaciones)
 # Funciones de orden superior 
 
 
-def doble(n):
+def doble(n: int | float):
     return n * 2
 
-def cuadrado(n):
+def cuadrado(n: int | float):
     return n ** 2
 
-def formato_log(mensaje):
+def formato_log(mensaje: str):
     return f"[LOG_SISTEMA]: {mensaje}"
 
 
